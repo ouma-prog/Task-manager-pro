@@ -1,0 +1,77 @@
+Task Manager Pro : Application Full-Stack (React + Node.js + MongoDB) avec tests Cypress
+
+Description /
+
+Task Manager Pro est une mini-application Full-Stack que j’ai développée pour démontrer mes compétences en :
+
+Développement React (hooks, composants, events)
+
+Création d’un backend Node.js / Express
+
+Conception d’une API REST complète (CRUD)
+
+Utilisation de MongoDB + Mongoose pour stocker les données
+
+Tests E2E automatisés avec Cypress
+
+L’application permet d’ajouter, afficher, modifier et supprimer des tâches, avec un front moderne et un backend connecté à une base de données.
+
+Stack Technique :
+Frontend : React (Vite) / Hooks (useState, useEffect) /Fetch API / Cypress (tests end-to-end)
+
+Backend: Node.js /Express.js/ Mongoose/ API REST (CRUD)
+
+Base de données: MongoDB Community Edition (local) /Visualisation via MongoDB Compass / Base : taskmanager  /Collection : tasks
+
+Cloner le projet:
+git clone https://github.com/TON-UTILISATEUR/task-manager-pro.git
+cd task-manager-pro 
+
+Lancer le backend :
+cd backend
+npm install
+
+Démarrer MongoDB :
+mongod --dbpath ~/data/db
+
+Backend disponible sur :
+➡️ http://localhost:3001
+
+Lancer le frontend
+cd frontend
+npm install
+npm run dev
+
+Frontend disponible sur :
+➡️ http://localhost:5173
+
+API Endpoints
+Méthode	   Route	     Description
+GET	      /tasks         	Récupère toutes les tâches
+POST	 /tasks	           Ajoute une nouvelle tâche
+PUT  	/tasks/:id	       Met à jour une tâche (titre / état)
+DELETE	 /tasks/:id	        Supprime une tâche
+
+Tests End-to-End (Cypress)
+Lancer Cypress :
+cd frontend
+npx cypress open
+
+Objectifs du projet
+
+✔️ Démontrer mes compétences Full-Stack
+✔️ Utiliser une vraie base de données (MongoDB)
+✔️ Appliquer de bonnes pratiques (API REST, architecture)
+✔️ Intégrer des tests automatisés
+
+Améliorations prévues: 
+
+Ajouter des tests unitaires (Jest / Vitest)
+
+Automatiser le backend avec Supertest
+
+Tests E2E additionnels
+
+Déploiement (Vercel + Render)
+
+Amélioration du design UI
